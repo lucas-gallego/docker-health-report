@@ -1,0 +1,6 @@
+[
+  {"name":"demo-web","state":"running","health":"healthy","restarts":0,"mounts":1},
+  {"name":"demo-cache","state":"running","health":"-","restarts":0,"mounts":0},
+  {"name":"demo-worker","state":"running","health":"unhealthy","restarts":5,"mounts":2},
+  {"name":"demo-export","state":"exited","health":"-","restarts":0,"mounts":1}
+]
